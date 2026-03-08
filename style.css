@@ -1,0 +1,23 @@
+body {
+    background-color: #fff5f7; /* Warna latar belakang sangat lembut */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #4a4a4a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+h1 {
+    color: #d4a373; /* Warna gold lembut */
+    font-size: 3rem;
+    border-bottom: 2px solid #ffb7c5; /* Garisan bawah pink lembut */
+    padding-bottom: 10px;
+}
+
+p {
+    font-style: italic;
+    color: #888;
+}
